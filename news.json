@@ -1,7 +1,23 @@
 {
-  "updated": "2026-11-29T00:20:14.784838+00:00",
+  "updated": "2026-11-29T08:30:13.326911+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "acf726070823",
+      "tag": "neuro",
+      "tagLabel": "신경과학 / Neuroscience",
+      "source": "ScienceDaily Mind",
+      "time": "8시간 전 / 8h ago",
+      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "titleKo": "",
+      "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+      "aiSummary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+      "keyPoints": [],
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+      "featured": true
+    },
     {
       "id": "07276f3b73db",
       "tag": "psych",
@@ -16,7 +32,7 @@
       "aiSummaryEn": "People who consume more true crime tend to be curious about the minds of dangerous people rather than violence itself, and they show little sign of poorer mental health",
       "keyPoints": [],
       "url": "https://www.psypost.org/why-do-people-love-true-crime-new-study-points-to-curiosity-about-dangerous-minds/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "f499b9023045",
@@ -304,22 +320,6 @@
       "aiSummaryEn": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. We propose a scoring framework that combines a small set of hard checks every answer must pass with a wider set of softer checks whose scores are blended into one number per candidate. This adaptive sc",
       "keyPoints": [],
       "url": "https://arxiv.org/abs/2611.33161",
-      "featured": false
-    },
-    {
-      "id": "072cba4623e7",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "방금 전 / Just now",
-      "title": "Sociologists found strict atheists aren’t the ones pairing science with ghosts and jinxes—that link appears in people straddling two worlds you’d expect to clash",
-      "titleKo": "",
-      "summary": "Trusting science over church rules doesn't always erase superstition—it just shifts it away from traditional miracles. Research shows ghosts, curses, and everyday rituals resonate most with people who pair a scientific outlook with lingering ties to faith, not strict atheists.",
-      "aiSummary": "Trusting science over church rules doesn't always erase superstition—it just shifts it away from traditional miracles. Research shows ghosts, curses, and everyday rituals resonate most with people who pair a scientific outlook with lingering ties to faith, not strict atheists.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Trusting science over church rules doesn't always erase superstition—it just shifts it away from traditional miracles. Research shows ghosts, curses, and everyday rituals resonate most with people who pair a scientific outlook with lingering ties to faith, not strict atheists.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/sociologists-found-strict-atheists-arent-the-ones-pairing-science-with-ghosts-and-jinxes-that-link-appears-in-people-straddling-two-worlds-youd-expect-to-clash/",
       "featured": false
     }
   ]
