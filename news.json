@@ -1,7 +1,55 @@
 {
-  "updated": "2026-11-29T23:52:53.643835+00:00",
+  "updated": "2026-11-30T07:32:56.708194+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "58c7a391b002",
+      "tag": "behav",
+      "tagLabel": "행동과학 / Behavioral Science",
+      "source": "Behavioral Scientist",
+      "time": "54일 전 / 54d ago",
+      "title": "Frontiers: A Roundtable Discussion on the I-Frame vs. S-Frame Debate",
+      "titleKo": "",
+      "summary": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen? Is it through interventions focused on influencing individual behavior while maintaining freedom of choice? Is it by changing policies and laws, and thereby the systems, that individuals operate within? Is it a combination of the two? Is the distinction between an individual- or systems-focus a helpful one? Or, is the world too messy and complex? How should applied behavioral scientists navigate the financial and political influences on the work ",
+      "aiSummary": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen? Is it through interventions focused on influencing individual behavior while maintaining freedom of choice? Is it by changing policies and laws, and thereby the systems, that individuals operate within? Is it a combination of the two? Is the distinction between an individual- or systems-focus a helpful one? Or, is the world too messy and complex? How should applied behavioral scientists navigate the financial and political influences on the work ",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen? Is it through interventions focused on influencing individual behavior while maintaining freedom of choice? Is it by changing policies and laws, and thereby the systems, that individuals operate within? Is it a combination of the two? Is the distinction between an individual- or systems-focus a helpful one? Or, is the world too messy and complex? How should applied behavioral scientists navigate the financial and political influences on the work ",
+      "keyPoints": [],
+      "url": "https://behavioralscientist.org/frontiers-a-roundtable-discussion-on-the-i-frame-vs-s-frame-debate/",
+      "featured": true
+    },
+    {
+      "id": "e92fe64f5af3",
+      "tag": "behav",
+      "tagLabel": "행동과학 / Behavioral Science",
+      "source": "Behavioral Scientist",
+      "time": "110일 전 / 110d ago",
+      "title": "What It’s Like to Be…a Mail Carrier",
+      "titleKo": "",
+      "summary": "Loading the mail truck before the day begins, dealing with aggressive dogs and bad weather, and keeping a neighborhood connected by showing up every day with John Ayala, a retired mail carrier in Los Angeles. How did a golf club help him deliver packages? And what does a mail carrier learn about us from our mail? [buzzsprout episode='19556309' player='true'] View the episode transcript About What It's Like to Be... In each episode of What It's Like to Be..., bestselling author Dan Heath speaks with someone about what it's like to walk in their (work) shoes. Behavioral Scientist serves as a dis",
+      "aiSummary": "Loading the mail truck before the day begins, dealing with aggressive dogs and bad weather, and keeping a neighborhood connected by showing up every day with John Ayala, a retired mail carrier in Los Angeles. How did a golf club help him deliver packages? And what does a mail carrier learn about us from our mail? [buzzsprout episode='19556309' player='true'] View the episode transcript About What It's Like to Be... In each episode of What It's Like to Be..., bestselling author Dan Heath speaks with someone about what it's like to walk in their (work) shoes. Behavioral Scientist serves as a dis",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Loading the mail truck before the day begins, dealing with aggressive dogs and bad weather, and keeping a neighborhood connected by showing up every day with John Ayala, a retired mail carrier in Los Angeles. How did a golf club help him deliver packages? And what does a mail carrier learn about us from our mail? [buzzsprout episode='19556309' player='true'] View the episode transcript About What It's Like to Be... In each episode of What It's Like to Be..., bestselling author Dan Heath speaks with someone about what it's like to walk in their (work) shoes. Behavioral Scientist serves as a dis",
+      "keyPoints": [],
+      "url": "https://behavioralscientist.org/what-its-like-to-be-a-mail-carrier/",
+      "featured": false
+    },
+    {
+      "id": "5dc3cdc8031b",
+      "tag": "neuro",
+      "tagLabel": "신경과학 / Neuroscience",
+      "source": "ScienceDaily Mind",
+      "time": "2일 전 / 2d ago",
+      "title": "A single psychedelic dose may relieve depression in just 48 hours",
+      "titleKo": "",
+      "summary": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
+      "aiSummary": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
+      "keyPoints": [],
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+      "featured": false
+    },
     {
       "id": "0dc2d818e4a3",
       "tag": "psych",
@@ -16,7 +64,7 @@
       "aiSummaryEn": "A compound that delivers copper to cells may help flush toxic proteins from the brain. In a mouse model of Alzheimer's disease, the treatment increased protective blood vessel pumps and restored long-term spatial memory.",
       "keyPoints": [],
       "url": "https://www.psypost.org/experimental-copper-drug-restores-brain-waste-pumps-and-improves-memory-in-alzhe/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "982626165a3a",
@@ -272,54 +320,6 @@
       "aiSummaryEn": "A study of toddlers suggests that eating an evening meal higher in carbohydrates and calories is associated with slightly longer daily sleep durations. However, the observed differences were small, and the findings rely on observational dietary records.",
       "keyPoints": [],
       "url": "https://www.psypost.org/evening-carbohydrates-linked-to-slightly-longer-sleep-in-toddlers/",
-      "featured": false
-    },
-    {
-      "id": "a5ed7bd38c39",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "3시간 전 / 3h ago",
-      "title": "Calming kids with screens creates a developmental feedback loop for most families",
-      "titleKo": "",
-      "summary": "Handing a toddler a smartphone to calm a tantrum is tied to lower self-control. A new multi-year study reveals that for most children, screen time and cognitive skills influence each other in a continuous developmental loop.",
-      "aiSummary": "Handing a toddler a smartphone to calm a tantrum is tied to lower self-control. A new multi-year study reveals that for most children, screen time and cognitive skills influence each other in a continuous developmental loop.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Handing a toddler a smartphone to calm a tantrum is tied to lower self-control. A new multi-year study reveals that for most children, screen time and cognitive skills influence each other in a continuous developmental loop.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/calming-kids-with-screens-creates-a-developmental-feedback-loop-for-most-familie/",
-      "featured": false
-    },
-    {
-      "id": "819f445b7176",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "3시간 전 / 3h ago",
-      "title": "Pain is most closely tied to how healthy people feel, while anxiety and depression are most closely tied to happiness",
-      "titleKo": "",
-      "summary": "Being able to walk without difficulty, care for oneself, and manage daily tasks were all linked to better self-rated health in a survey of South Korean adults, but pain and discomfort showed the strongest link.",
-      "aiSummary": "Being able to walk without difficulty, care for oneself, and manage daily tasks were all linked to better self-rated health in a survey of South Korean adults, but pain and discomfort showed the strongest link.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Being able to walk without difficulty, care for oneself, and manage daily tasks were all linked to better self-rated health in a survey of South Korean adults, but pain and discomfort showed the strongest link.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/pain-is-most-closely-tied-to-how-healthy-people-feel-while-anxiety-and-depression-are-most-closely-tied-to-happiness/",
-      "featured": false
-    },
-    {
-      "id": "79faf3f582e1",
-      "tag": "behav",
-      "tagLabel": "행동과학 / Behavioral Science",
-      "source": "Behavioral Scientist",
-      "time": "44일 전 / 44d ago",
-      "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
-      "titleKo": "",
-      "summary": "We had a lively debate and discussion during the event. Thank you to all those who were able to attend live. If you weren't able to make it, you can view the recording here . (The link is the same as the registration link. After you register/login, you’ll be taken to the video.) Watch the recording * * * What do you think? What are your perspectives on the debate? Has the i-frame vs. s-frame debate influenced your work? Where do you agree, and where do you disagree? What related questions are you grappling with? Where do you think the applied behavioral science goes next? Share your perspectiv",
-      "aiSummary": "We had a lively debate and discussion during the event. Thank you to all those who were able to attend live. If you weren't able to make it, you can view the recording here . (The link is the same as the registration link. After you register/login, you’ll be taken to the video.) Watch the recording * * * What do you think? What are your perspectives on the debate? Has the i-frame vs. s-frame debate influenced your work? Where do you agree, and where do you disagree? What related questions are you grappling with? Where do you think the applied behavioral science goes next? Share your perspectiv",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "We had a lively debate and discussion during the event. Thank you to all those who were able to attend live. If you weren't able to make it, you can view the recording here . (The link is the same as the registration link. After you register/login, you’ll be taken to the video.) Watch the recording * * * What do you think? What are your perspectives on the debate? Has the i-frame vs. s-frame debate influenced your work? Where do you agree, and where do you disagree? What related questions are you grappling with? Where do you think the applied behavioral science goes next? Share your perspectiv",
-      "keyPoints": [],
-      "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
       "featured": false
     }
   ]
