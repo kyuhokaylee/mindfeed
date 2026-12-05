@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-04T23:43:03.199341+00:00",
+  "updated": "2026-12-05T07:04:44.705093+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "835d4ffa80a5",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "6시간 전 / 6h ago",
+      "title": "What eye movements show about reading and memory limits",
+      "titleKo": "",
+      "summary": "When forced to read under strict time limits, people with stronger working memories are much better at skimming texts. Eye-tracking data reveals that these readers manage their time more efficiently, leading to better factual recall.",
+      "aiSummary": "When forced to read under strict time limits, people with stronger working memories are much better at skimming texts. Eye-tracking data reveals that these readers manage their time more efficiently, leading to better factual recall.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "When forced to read under strict time limits, people with stronger working memories are much better at skimming texts. Eye-tracking data reveals that these readers manage their time more efficiently, leading to better factual recall.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+      "featured": true
+    },
+    {
+      "id": "69eec274fab4",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "7시간 전 / 7h ago",
+      "title": "Your daily matcha isn’t a shortcut to sharper thinking — but scientists found it may actually change how well you sleep and read faces",
+      "titleKo": "",
+      "summary": "In a yearlong trial of older adults with early cognitive decline, daily matcha capsules didn't improve general thinking or clear brain amyloid. Instead, participants slept better and became more accurate at reading emotions on other people's faces.",
+      "aiSummary": "In a yearlong trial of older adults with early cognitive decline, daily matcha capsules didn't improve general thinking or clear brain amyloid. Instead, participants slept better and became more accurate at reading emotions on other people's faces.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "In a yearlong trial of older adults with early cognitive decline, daily matcha capsules didn't improve general thinking or clear brain amyloid. Instead, participants slept better and became more accurate at reading emotions on other people's faces.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
+      "featured": false
+    },
     {
       "id": "db6ac689fd14",
       "tag": "psych",
@@ -16,7 +48,7 @@
       "aiSummaryEn": "Everyday assumptions treat extraverts as the default winners of social life and introverts as self-sufficient loners. Together, a 2023 survey and an earlier 2016 study show why disconnection can hit introverts harder and why outgoing traits are not always everyone's preference either.",
       "keyPoints": [],
       "url": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "f7167dbe7ddc",
@@ -288,38 +320,6 @@
       "aiSummaryEn": "Digging line to redirect the country's fiercest wildland fires, sleeping in the dirt after a 16-hour day, and turning physical endurance into a public service with Ben Strahan, a hotshot crew superintendent in California. What does a wildfire sound like up close? And where does a crew go when the fire threatens to overrun them? [buzzsprout episode='19534994' player='true'] View the episode transcript About What It's Like to Be... In each episode of What It's Like to Be..., bestselling author Dan Heath speaks with someone about what it's like to walk in their (work) shoes. Behavioral Scientist ",
       "keyPoints": [],
       "url": "https://behavioralscientist.org/what-its-like-to-be-a-hotshot/",
-      "featured": false
-    },
-    {
-      "id": "e1c26d3c9278",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "1일 전 / 1d ago",
-      "title": "Low vitamin D levels may be costing you sleep every night",
-      "titleKo": "",
-      "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
-      "aiSummary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
-      "featured": false
-    },
-    {
-      "id": "0a55ad9333ee",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "1일 전 / 1d ago",
-      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-      "titleKo": "",
-      "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a small fraction of personality differences, underscoring the importance of life experiences and environmental influences.",
-      "aiSummary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a small fraction of personality differences, underscoring the importance of life experiences and environmental influences.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a small fraction of personality differences, underscoring the importance of life experiences and environmental influences.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
       "featured": false
     }
   ]
