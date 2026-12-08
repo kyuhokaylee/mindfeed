@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-07T21:37:03.770758+00:00",
+  "updated": "2026-12-08T07:29:03.715803+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "d4edebd78885",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "8시간 전 / 8h ago",
+      "title": "Women perceive rivals as more flirtatious after smelling compound found in male sweat, study finds",
+      "titleKo": "",
+      "summary": "A chemical compound found in male sweat may subtly influence female social dynamics. A recent experiment found that smelling the compound increased women's willingness to spread negative gossip and made them view potential romantic rivals as more flirtatious.",
+      "aiSummary": "A chemical compound found in male sweat may subtly influence female social dynamics. A recent experiment found that smelling the compound increased women's willingness to spread negative gossip and made them view potential romantic rivals as more flirtatious.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "A chemical compound found in male sweat may subtly influence female social dynamics. A recent experiment found that smelling the compound increased women's willingness to spread negative gossip and made them view potential romantic rivals as more flirtatious.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/male-sweat-compound-increases-negative-gossip-among-women-in-romantic-competitio/",
+      "featured": true
+    },
+    {
+      "id": "e1c26d3c9278",
+      "tag": "neuro",
+      "tagLabel": "신경과학 / Neuroscience",
+      "source": "ScienceDaily Mind",
+      "time": "5일 전 / 5d ago",
+      "title": "Low vitamin D levels may be costing you sleep every night",
+      "titleKo": "",
+      "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
+      "aiSummary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
+      "keyPoints": [],
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+      "featured": false
+    },
     {
       "id": "2c131933af20",
       "tag": "psych",
@@ -16,7 +48,7 @@
       "aiSummaryEn": "Differences in politics and background may matter less for solidarity among people of color than commonly assumed. Messages about shared discrimination boosted solidarity across racial, political, and social lines in a new analysis.",
       "keyPoints": [],
       "url": "https://www.psypost.org/does-politics-weaken-solidarity-between-people-of-color-a-study-of-5813-people-offers-an-unexpected-answer/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "ed05f76c76fd",
@@ -288,38 +320,6 @@
       "aiSummaryEn": "arXiv:2612.06330v1 Announce Type: new Abstract: Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution instead of discarding them. For language inference, LoD requires no changes to pretrained model weights and achieves $O(N^{3/2})$ prefill work and $O(N^{1/2})$ work per decode step. Experiments on Qwe",
       "keyPoints": [],
       "url": "https://arxiv.org/abs/2612.06330",
-      "featured": false
-    },
-    {
-      "id": "80308ae36774",
-      "tag": "ai",
-      "tagLabel": "AI 연구 / AI Research",
-      "source": "arXiv – cs.LG",
-      "time": "2시간 전 / 2h ago",
-      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
-      "titleKo": "",
-      "summary": "arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail",
-      "aiSummary": "arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail",
-      "keyPoints": [],
-      "url": "https://arxiv.org/abs/2612.06331",
-      "featured": false
-    },
-    {
-      "id": "9b7e1036cd56",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "arXiv – q-bio.NC",
-      "time": "2시간 전 / 2h ago",
-      "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
-      "titleKo": "",
-      "summary": "arXiv:2612.06449v1 Announce Type: new Abstract: Intracortical brain-computer interfaces (iBCIs) require informative neural features to decode motions or intentions. Traditional threshold-crossing rates (TCRs) discard spikes below the threshold. Features built from filtering, rectification and integration avoid the threshold, but their frequency bands have been selected without a principled metric and their integration has not been examined systematically. We propose leaky-integrated spiking activity (LISA), a causal feature whose frequency band is set for each subject by a label-free metric, t",
-      "aiSummary": "",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "",
-      "keyPoints": [],
-      "url": "https://arxiv.org/abs/2612.06449",
       "featured": false
     }
   ]
