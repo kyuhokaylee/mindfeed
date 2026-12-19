@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-19T15:45:09.490199+00:00",
+  "updated": "2026-12-19T19:39:12.378111+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "07467cc1446c",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "방금 전 / Just now",
+      "title": "Having a “waifu” or “husbando” is not just for single people, study of 1,605 anime fans suggests",
+      "titleKo": "",
+      "summary": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
+      "aiSummary": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
+      "featured": true
+    },
+    {
+      "id": "445212e544b7",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "2시간 전 / 2h ago",
+      "title": "People with more chaotic childhoods tend to exhibit more spitefulness in adulthood, especially among men",
+      "titleKo": "",
+      "summary": "Adults who remember growing up in chaotic, inconsistent homes tend to report higher spitefulness, especially among men, according to new research. Recalled financial hardship, however, did not show the same link.",
+      "aiSummary": "Adults who remember growing up in chaotic, inconsistent homes tend to report higher spitefulness, especially among men, according to new research. Recalled financial hardship, however, did not show the same link.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Adults who remember growing up in chaotic, inconsistent homes tend to report higher spitefulness, especially among men, according to new research. Recalled financial hardship, however, did not show the same link.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/people-with-more-chaotic-childhoods-tend-to-exhibit-more-spitefulness-in-adulthood-especially-among-men/",
+      "featured": false
+    },
     {
       "id": "558806cc52d9",
       "tag": "psych",
@@ -16,7 +48,7 @@
       "aiSummaryEn": "Trying cannabis and developing a cannabis addiction share genetic roots with different brain systems, according to a genetic analysis published in Neuropsychopharmacology.",
       "keyPoints": [],
       "url": "https://www.psypost.org/cannabis-use-and-cannabis-use-disorder-are-linked-to-separate-brain-networks-and-white-matter-wiring-genetic-study-suggests/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "6022db582491",
@@ -288,38 +320,6 @@
       "aiSummaryEn": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organiza",
       "keyPoints": [],
       "url": "https://arxiv.org/abs/2612.27320",
-      "featured": false
-    },
-    {
-      "id": "e3ea23577fc7",
-      "tag": "ai",
-      "tagLabel": "AI 연구 / AI Research",
-      "source": "arXiv – cs.AI",
-      "time": "18시간 전 / 18h ago",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "titleKo": "",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents t",
-      "aiSummary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents t",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents t",
-      "keyPoints": [],
-      "url": "https://arxiv.org/abs/2612.27331",
-      "featured": false
-    },
-    {
-      "id": "25b1e4a4a35c",
-      "tag": "ai",
-      "tagLabel": "AI 연구 / AI Research",
-      "source": "arXiv – cs.LG",
-      "time": "18시간 전 / 18h ago",
-      "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
-      "titleKo": "",
-      "summary": "arXiv:2612.27266v1 Announce Type: new Abstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating a",
-      "aiSummary": "arXiv:2612.27266v1 Announce Type: new Abstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating a",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "arXiv:2612.27266v1 Announce Type: new Abstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating a",
-      "keyPoints": [],
-      "url": "https://arxiv.org/abs/2612.27266",
       "featured": false
     }
   ]
