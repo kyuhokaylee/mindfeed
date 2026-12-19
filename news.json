@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-19T19:39:12.378111+00:00",
+  "updated": "2026-12-19T22:53:04.411024+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "c18a76b8daa8",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "1시간 전 / 1h ago",
+      "title": "What is “intergenerational trauma”? A social worker explains how one generation’s experiences can affect descendants",
+      "titleKo": "",
+      "summary": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
+      "aiSummary": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/what-is-intergenerational-trauma-a-social-worker-explains-how-one-generations-experiences-can-affect-descendants/",
+      "featured": true
+    },
     {
       "id": "07467cc1446c",
       "tag": "psych",
@@ -16,7 +32,7 @@
       "aiSummaryEn": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
       "keyPoints": [],
       "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "445212e544b7",
@@ -304,22 +320,6 @@
       "aiSummaryEn": "A single low dose of ketamine can lift severe, treatment-resistant depression within hours—even though it normally dampens neural activity. Neuroscientists are still unraveling this paradox, with clues now pointing beyond neurons to helper cells called astrocytes.",
       "keyPoints": [],
       "url": "https://www.psypost.org/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry/",
-      "featured": false
-    },
-    {
-      "id": "a22fbbb6614f",
-      "tag": "ai",
-      "tagLabel": "AI 연구 / AI Research",
-      "source": "arXiv – cs.AI",
-      "time": "18시간 전 / 18h ago",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "titleKo": "",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organiza",
-      "aiSummary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organiza",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organiza",
-      "keyPoints": [],
-      "url": "https://arxiv.org/abs/2612.27320",
       "featured": false
     }
   ]
