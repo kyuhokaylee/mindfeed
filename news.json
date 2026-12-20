@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-19T22:53:04.411024+00:00",
+  "updated": "2026-12-20T01:45:01.173335+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "a07404211fc6",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "방금 전 / Just now",
+      "title": "Atypical sensory processing in adults is linked to altered brain network connectivity",
+      "titleKo": "",
+      "summary": "Adults with elevated autistic traits often experience the sensory world differently. A new study links these atypical sensory experiences to specific variations in resting brain network connectivity, highlighting the relevance of sensory processing across the broader autism spectrum.",
+      "aiSummary": "Adults with elevated autistic traits often experience the sensory world differently. A new study links these atypical sensory experiences to specific variations in resting brain network connectivity, highlighting the relevance of sensory processing across the broader autism spectrum.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Adults with elevated autistic traits often experience the sensory world differently. A new study links these atypical sensory experiences to specific variations in resting brain network connectivity, highlighting the relevance of sensory processing across the broader autism spectrum.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/atypical-sensory-processing-in-adults-is-linked-to-altered-brain-network-connect/",
+      "featured": true
+    },
+    {
+      "id": "b42464ed9741",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "2시간 전 / 2h ago",
+      "title": "How faith in upward mobility makes childless adults more confident about becoming parents",
+      "titleKo": "",
+      "summary": "Childless adults who believe hard work can improve socioeconomic standing report stronger intentions to have children, according to four studies in the British Journal of Psychology. This effect is largely driven by greater confidence in parenting ability.",
+      "aiSummary": "Childless adults who believe hard work can improve socioeconomic standing report stronger intentions to have children, according to four studies in the British Journal of Psychology. This effect is largely driven by greater confidence in parenting ability.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Childless adults who believe hard work can improve socioeconomic standing report stronger intentions to have children, according to four studies in the British Journal of Psychology. This effect is largely driven by greater confidence in parenting ability.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/how-faith-in-upward-mobility-makes-childless-adults-more-confident-about-becoming-parents/",
+      "featured": false
+    },
     {
       "id": "c18a76b8daa8",
       "tag": "psych",
@@ -16,7 +48,7 @@
       "aiSummaryEn": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
       "keyPoints": [],
       "url": "https://www.psypost.org/what-is-intergenerational-trauma-a-social-worker-explains-how-one-generations-experiences-can-affect-descendants/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "07467cc1446c",
@@ -288,38 +320,6 @@
       "aiSummaryEn": "A recent study reveals that war survivors can vividly picture past events in their minds while simultaneously accepting that those events likely never happened, highlighting how external evidence and media narratives can rewrite personal history.",
       "keyPoints": [],
       "url": "https://www.psypost.org/why-war-survivors-sometimes-stop-believing-their-own-vivid-memories/",
-      "featured": false
-    },
-    {
-      "id": "0e20c5cdfb52",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "2시간 전 / 2h ago",
-      "title": "Psychology says exaggerating when you don’t know the facts isn’t an outright lie, yet your body may still let slip a subtle signal",
-      "titleKo": "",
-      "summary": "Talking up your performance before you know the real score can feel calmer and more convincing than telling an outright lie. Research suggests that uncertain boasting lands both confidence and subtle sweat-gland stress midway between honesty and deception.",
-      "aiSummary": "Talking up your performance before you know the real score can feel calmer and more convincing than telling an outright lie. Research suggests that uncertain boasting lands both confidence and subtle sweat-gland stress midway between honesty and deception.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Talking up your performance before you know the real score can feel calmer and more convincing than telling an outright lie. Research suggests that uncertain boasting lands both confidence and subtle sweat-gland stress midway between honesty and deception.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/psychology-says-exaggerating-when-you-dont-know-the-facts-isnt-an-outright-lie-yet-your-body-may-still-let-slip-a-subtle-signal/",
-      "featured": false
-    },
-    {
-      "id": "6e46ce37d426",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "3시간 전 / 3h ago",
-      "title": "Ketamine is a confusingly effective “miracle drug” for depression – a neuroscientist explains its curious biochemistry",
-      "titleKo": "",
-      "summary": "A single low dose of ketamine can lift severe, treatment-resistant depression within hours—even though it normally dampens neural activity. Neuroscientists are still unraveling this paradox, with clues now pointing beyond neurons to helper cells called astrocytes.",
-      "aiSummary": "A single low dose of ketamine can lift severe, treatment-resistant depression within hours—even though it normally dampens neural activity. Neuroscientists are still unraveling this paradox, with clues now pointing beyond neurons to helper cells called astrocytes.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "A single low dose of ketamine can lift severe, treatment-resistant depression within hours—even though it normally dampens neural activity. Neuroscientists are still unraveling this paradox, with clues now pointing beyond neurons to helper cells called astrocytes.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry/",
       "featured": false
     }
   ]
