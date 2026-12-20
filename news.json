@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-20T01:45:01.173335+00:00",
+  "updated": "2026-12-20T07:48:56.418694+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "101fe56bdbde",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "4시간 전 / 4h ago",
+      "title": "A common defensive habit is actually linked to healthier marriages, new study suggests",
+      "titleKo": "",
+      "summary": "Refusing to take the blame during marital arguments is typically viewed as a toxic, defensive habit. However, new psychology research reveals that calmly rejecting misplaced blame may actually be associated with healthier, more positive relationships.",
+      "aiSummary": "Refusing to take the blame during marital arguments is typically viewed as a toxic, defensive habit. However, new psychology research reveals that calmly rejecting misplaced blame may actually be associated with healthier, more positive relationships.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Refusing to take the blame during marital arguments is typically viewed as a toxic, defensive habit. However, new psychology research reveals that calmly rejecting misplaced blame may actually be associated with healthier, more positive relationships.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/",
+      "featured": true
+    },
     {
       "id": "a07404211fc6",
       "tag": "psych",
@@ -16,7 +32,7 @@
       "aiSummaryEn": "Adults with elevated autistic traits often experience the sensory world differently. A new study links these atypical sensory experiences to specific variations in resting brain network connectivity, highlighting the relevance of sensory processing across the broader autism spectrum.",
       "keyPoints": [],
       "url": "https://www.psypost.org/atypical-sensory-processing-in-adults-is-linked-to-altered-brain-network-connect/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "b42464ed9741",
@@ -304,22 +320,6 @@
       "aiSummaryEn": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
       "keyPoints": [],
       "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "featured": false
-    },
-    {
-      "id": "9c1a35de5fee",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "방금 전 / Just now",
-      "title": "Why war survivors sometimes stop believing their own vivid memories",
-      "titleKo": "",
-      "summary": "A recent study reveals that war survivors can vividly picture past events in their minds while simultaneously accepting that those events likely never happened, highlighting how external evidence and media narratives can rewrite personal history.",
-      "aiSummary": "A recent study reveals that war survivors can vividly picture past events in their minds while simultaneously accepting that those events likely never happened, highlighting how external evidence and media narratives can rewrite personal history.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "A recent study reveals that war survivors can vividly picture past events in their minds while simultaneously accepting that those events likely never happened, highlighting how external evidence and media narratives can rewrite personal history.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/why-war-survivors-sometimes-stop-believing-their-own-vivid-memories/",
       "featured": false
     }
   ]
