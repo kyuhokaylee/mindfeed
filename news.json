@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-20T23:15:44.779545+00:00",
+  "updated": "2026-12-21T04:57:13.493103+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "b7fa194c20de",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "5시간 전 / 5h ago",
+      "title": "Neuroscience shows trying to brush off a swear word still leaves a mark on your brain. Humor, strangely, weakens its pull on your focus.",
+      "titleKo": "",
+      "summary": "Two 2026 studies show that taboo words leave a stubborn brainwave footprint even when you try to accept them calmly without judgment. When profanity is genuinely funny, though, it loses some of its power to pull your focus off track.",
+      "aiSummary": "Two 2026 studies show that taboo words leave a stubborn brainwave footprint even when you try to accept them calmly without judgment. When profanity is genuinely funny, though, it loses some of its power to pull your focus off track.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Two 2026 studies show that taboo words leave a stubborn brainwave footprint even when you try to accept them calmly without judgment. When profanity is genuinely funny, though, it loses some of its power to pull your focus off track.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/neuroscience-shows-trying-to-brush-off-a-swear-word-still-leaves-a-mark-on-your-brain-humor-strangely-weakens-its-pull-on-your-focus/",
+      "featured": true
+    },
+    {
+      "id": "79faf3f582e1",
+      "tag": "behav",
+      "tagLabel": "행동과학 / Behavioral Science",
+      "source": "Behavioral Scientist",
+      "time": "66일 전 / 66d ago",
+      "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
+      "titleKo": "",
+      "summary": "We had a lively debate and discussion during the event. Thank you to all those who were able to attend live. If you weren't able to make it, you can view the recording here . (The link is the same as the registration link. After you register/login, you’ll be taken to the video.) Watch the recording * * * What do you think? What are your perspectives on the debate? Has the i-frame vs. s-frame debate influenced your work? Where do you agree, and where do you disagree? What related questions are you grappling with? Where do you think the applied behavioral science goes next? Share your perspectiv",
+      "aiSummary": "We had a lively debate and discussion during the event. Thank you to all those who were able to attend live. If you weren't able to make it, you can view the recording here . (The link is the same as the registration link. After you register/login, you’ll be taken to the video.) Watch the recording * * * What do you think? What are your perspectives on the debate? Has the i-frame vs. s-frame debate influenced your work? Where do you agree, and where do you disagree? What related questions are you grappling with? Where do you think the applied behavioral science goes next? Share your perspectiv",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "We had a lively debate and discussion during the event. Thank you to all those who were able to attend live. If you weren't able to make it, you can view the recording here . (The link is the same as the registration link. After you register/login, you’ll be taken to the video.) Watch the recording * * * What do you think? What are your perspectives on the debate? Has the i-frame vs. s-frame debate influenced your work? Where do you agree, and where do you disagree? What related questions are you grappling with? Where do you think the applied behavioral science goes next? Share your perspectiv",
+      "keyPoints": [],
+      "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
+      "featured": false
+    },
     {
       "id": "262ac00fb477",
       "tag": "psych",
@@ -16,7 +48,7 @@
       "aiSummaryEn": "An analysis of three long-term cohorts and 13 earlier studies links higher fruit and vegetable intake to lower dementia risk, with green leafy vegetables standing out in the new cohort data.",
       "keyPoints": [],
       "url": "https://www.psypost.org/diets-rich-in-vegetables-especially-leafy-greens-are-linked-to-lower-dementia-ri/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "58c7a391b002",
@@ -288,38 +320,6 @@
       "aiSummaryEn": "Childless adults who believe hard work can improve socioeconomic standing report stronger intentions to have children, according to four studies in the British Journal of Psychology. This effect is largely driven by greater confidence in parenting ability.",
       "keyPoints": [],
       "url": "https://www.psypost.org/how-faith-in-upward-mobility-makes-childless-adults-more-confident-about-becoming-parents/",
-      "featured": false
-    },
-    {
-      "id": "c18a76b8daa8",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "1시간 전 / 1h ago",
-      "title": "What is “intergenerational trauma”? A social worker explains how one generation’s experiences can affect descendants",
-      "titleKo": "",
-      "summary": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
-      "aiSummary": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/what-is-intergenerational-trauma-a-social-worker-explains-how-one-generations-experiences-can-affect-descendants/",
-      "featured": false
-    },
-    {
-      "id": "07467cc1446c",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "방금 전 / Just now",
-      "title": "Having a “waifu” or “husbando” is not just for single people, study of 1,605 anime fans suggests",
-      "titleKo": "",
-      "summary": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
-      "aiSummary": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
       "featured": false
     }
   ]
