@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-26T09:37:43.272945+00:00",
+  "updated": "2026-12-26T16:08:16.594339+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "01ec7e234b07",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "1시간 전 / 1h ago",
+      "title": "Trust in Trump emerges as one of the strongest predictors of belief in a vaccine-autism link",
+      "titleKo": "",
+      "summary": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
+      "aiSummary": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/trust-in-trump-emerges-as-one-of-the-strongest-predictors-of-belief-in-a-vaccine-autism-link/",
+      "featured": true
+    },
+    {
+      "id": "e8028355699b",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "3시간 전 / 3h ago",
+      "title": "Stanford scientists pinpoint two gut molecules tied to brain aging processes",
+      "titleKo": "",
+      "summary": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
+      "aiSummary": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/stanford-scientists-pinpoint-two-gut-molecules-tied-to-brain-aging-processes/",
+      "featured": false
+    },
+    {
+      "id": "cb01ed4c6d00",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "5시간 전 / 5h ago",
+      "title": "High self-esteem may offset jealousy in low-power men, but psychology research points to a catch for their partners",
+      "titleKo": "",
+      "summary": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
+      "aiSummary": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/high-self-esteem-may-offset-jealousy-in-low-power-men-but-psychology-research-points-to-a-catch-for-their-partners/",
+      "featured": false
+    },
     {
       "id": "e536ecb70630",
       "tag": "ai",
@@ -16,7 +64,7 @@
       "aiSummaryEn": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$",
       "keyPoints": [],
       "url": "https://arxiv.org/abs/2612.39832",
-      "featured": true
+      "featured": false
     },
     {
       "id": "0bc8a1629942",
@@ -272,54 +320,6 @@
       "aiSummaryEn": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
       "keyPoints": [],
       "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-      "featured": false
-    },
-    {
-      "id": "06f85a507c97",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "1일 전 / 1d ago",
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "titleKo": "",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "aiSummary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "featured": false
-    },
-    {
-      "id": "42b544c86ae4",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "4일 전 / 4d ago",
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "titleKo": "",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "aiSummary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "featured": false
-    },
-    {
-      "id": "ea679fbd57a1",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "3일 전 / 3d ago",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "titleKo": "",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "aiSummary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
       "featured": false
     }
   ]
