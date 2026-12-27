@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-27T00:28:06.735945+00:00",
+  "updated": "2026-12-27T06:57:28.401979+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "f34dc8589bee",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "5시간 전 / 5h ago",
+      "title": "Gentle parenting can be really hard on parents, according to psychology",
+      "titleKo": "",
+      "summary": "Despite its viral popularity, \"gentle parenting\" lacks empirical evaluation. Preliminary data from over 100 parents reveal a striking paradox: while practitioners prioritize emotional regulation and empathy, many experience significant exhaustion, social isolation, and self-doubt.",
+      "aiSummary": "Despite its viral popularity, \"gentle parenting\" lacks empirical evaluation. Preliminary data from over 100 parents reveal a striking paradox: while practitioners prioritize emotional regulation and empathy, many experience significant exhaustion, social isolation, and self-doubt.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Despite its viral popularity, \"gentle parenting\" lacks empirical evaluation. Preliminary data from over 100 parents reveal a striking paradox: while practitioners prioritize emotional regulation and empathy, many experience significant exhaustion, social isolation, and self-doubt.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/gentle-parenting-can-be-really-hard-on-parents-according-to-psychology/",
+      "featured": true
+    },
     {
       "id": "14c643f32d7f",
       "tag": "psych",
@@ -16,7 +32,7 @@
       "aiSummaryEn": "Some of the roots of ADHD may trace back to the placenta. Mothers whose children were later diagnosed with ADHD had lower levels of a key placental protein during the third trimester of pregnancy.",
       "keyPoints": [],
       "url": "https://www.psypost.org/lower-levels-of-a-placental-protein-late-in-pregnancy-linked-to-childrens-adhd-diagnosis/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "3073fc337f5f",
@@ -304,22 +320,6 @@
       "aiSummaryEn": "A massive study of nearly 580,000 Norwegian men finds that IQ scores began declining earlier among higher-income groups, while surging high school attendance temporarily hid that drop among lower-income peers.",
       "keyPoints": [],
       "url": "https://www.psypost.org/rising-high-school-attendance-temporarily-masked-an-earlier-decline-in-iq-scores/",
-      "featured": false
-    },
-    {
-      "id": "6883d7ed55dc",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "3시간 전 / 3h ago",
-      "title": "Sex matters more, not less, to wives’ happiness when they do most of the housework, study finds",
-      "titleKo": "",
-      "summary": "Married people tended to be happier in years when they had more sex. But for women, that link was weaker when housework was split evenly and stronger when they did nearly all of it.",
-      "aiSummary": "Married people tended to be happier in years when they had more sex. But for women, that link was weaker when housework was split evenly and stronger when they did nearly all of it.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Married people tended to be happier in years when they had more sex. But for women, that link was weaker when housework was split evenly and stronger when they did nearly all of it.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/",
       "featured": false
     }
   ]
