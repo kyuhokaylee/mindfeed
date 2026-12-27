@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-27T19:31:02.672391+00:00",
+  "updated": "2026-12-27T23:37:03.959165+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "fb9bd305f896",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "방금 전 / Just now",
+      "title": "Coached mental health app doubles care uptake on U.S. college campuses",
+      "titleKo": "",
+      "summary": "In a trial across 26 U.S. colleges, students offered a coached digital therapy program after screening were far more likely to start care and had lower disorder rates up to two years later.",
+      "aiSummary": "In a trial across 26 U.S. colleges, students offered a coached digital therapy program after screening were far more likely to start care and had lower disorder rates up to two years later.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "In a trial across 26 U.S. colleges, students offered a coached digital therapy program after screening were far more likely to start care and had lower disorder rates up to two years later.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/coached-digital-therapy-boosts-college-mental-health-care-and-lowers-disorder-ra/",
+      "featured": true
+    },
+    {
+      "id": "d694488da739",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "2시간 전 / 2h ago",
+      "title": "Longitudinal study maps distinct anxiety and depression trajectories in transgender and nonbinary youth",
+      "titleKo": "",
+      "summary": "A 30-month study in JAMA Pediatrics found most transgender and nonbinary teens had anxiety and depression symptoms that stayed low or eased, while family support was linked to lower odds of lasting severe symptoms.",
+      "aiSummary": "A 30-month study in JAMA Pediatrics found most transgender and nonbinary teens had anxiety and depression symptoms that stayed low or eased, while family support was linked to lower odds of lasting severe symptoms.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "A 30-month study in JAMA Pediatrics found most transgender and nonbinary teens had anxiety and depression symptoms that stayed low or eased, while family support was linked to lower odds of lasting severe symptoms.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/longitudinal-study-maps-distinct-anxiety-and-depression-trajectories-in-transgender-and-nonbinary-youth/",
+      "featured": false
+    },
     {
       "id": "9b095f53f635",
       "tag": "psych",
@@ -16,7 +48,7 @@
       "aiSummaryEn": "In a large twin study in Lagos State, Nigeria, teenagers with stronger nonverbal reasoning appeared less shaped by harsh family and community environments when it came to disruptive behavior.",
       "keyPoints": [],
       "url": "https://www.psypost.org/higher-reasoning-ability-linked-to-reduced-environmental-risk-for-disruptive-beh/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "3975ab9aa6d6",
@@ -288,38 +320,6 @@
       "aiSummaryEn": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
       "keyPoints": [],
       "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "featured": false
-    },
-    {
-      "id": "ea679fbd57a1",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "4일 전 / 4d ago",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "titleKo": "",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "aiSummary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-      "featured": false
-    },
-    {
-      "id": "01ec7e234b07",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "1시간 전 / 1h ago",
-      "title": "Trust in Trump emerges as one of the strongest predictors of belief in a vaccine-autism link",
-      "titleKo": "",
-      "summary": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
-      "aiSummary": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/trust-in-trump-emerges-as-one-of-the-strongest-predictors-of-belief-in-a-vaccine-autism-link/",
       "featured": false
     }
   ]
