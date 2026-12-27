@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-27T14:23:37.290465+00:00",
+  "updated": "2026-12-27T19:31:02.672391+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "9b095f53f635",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "방금 전 / Just now",
+      "title": "Higher IQ may help shield teens in poverty from behavior problems, twin study suggests",
+      "titleKo": "",
+      "summary": "In a large twin study in Lagos State, Nigeria, teenagers with stronger nonverbal reasoning appeared less shaped by harsh family and community environments when it came to disruptive behavior.",
+      "aiSummary": "In a large twin study in Lagos State, Nigeria, teenagers with stronger nonverbal reasoning appeared less shaped by harsh family and community environments when it came to disruptive behavior.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "In a large twin study in Lagos State, Nigeria, teenagers with stronger nonverbal reasoning appeared less shaped by harsh family and community environments when it came to disruptive behavior.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/higher-reasoning-ability-linked-to-reduced-environmental-risk-for-disruptive-beh/",
+      "featured": true
+    },
+    {
+      "id": "3975ab9aa6d6",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "2시간 전 / 2h ago",
+      "title": "Lower inflammation lingered for a month after psilocybin therapy in people with Parkinson’s, new study finds",
+      "titleKo": "",
+      "summary": "In a small study of people with Parkinson's disease and mood problems, a combined measure of inflammation was lower after two doses of psilocybin, and it stayed lower a month after the second dose.",
+      "aiSummary": "In a small study of people with Parkinson's disease and mood problems, a combined measure of inflammation was lower after two doses of psilocybin, and it stayed lower a month after the second dose.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "In a small study of people with Parkinson's disease and mood problems, a combined measure of inflammation was lower after two doses of psilocybin, and it stayed lower a month after the second dose.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/lower-inflammation-lingered-for-a-month-after-psilocybin-therapy-in-people-with-parkinsons-new-study-finds/",
+      "featured": false
+    },
+    {
+      "id": "7f35edd8710d",
+      "tag": "psych",
+      "tagLabel": "심리학 / Psychology",
+      "source": "PsyPost",
+      "time": "4시간 전 / 4h ago",
+      "title": "New psychology research finds worrying often feels like “the real me” for people with internalizing symptoms",
+      "titleKo": "",
+      "summary": "New research in Clinical Psychological Science suggests that for people with more depression symptoms, worrying about a problem can feel truer to who they are than trying to reframe it constructively.",
+      "aiSummary": "New research in Clinical Psychological Science suggests that for people with more depression symptoms, worrying about a problem can feel truer to who they are than trying to reframe it constructively.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "New research in Clinical Psychological Science suggests that for people with more depression symptoms, worrying about a problem can feel truer to who they are than trying to reframe it constructively.",
+      "keyPoints": [],
+      "url": "https://www.psypost.org/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-with-internalizing-symptoms/",
+      "featured": false
+    },
     {
       "id": "eb38da2acdf3",
       "tag": "psych",
@@ -16,7 +64,7 @@
       "aiSummaryEn": "A small trial of 30 women suggests that adding mild frontal brain stimulation to three weeks of cognitive training may ease post-COVID anxiety and daytime sleepiness while improving memory and reaction speed, though larger studies are needed.",
       "keyPoints": [],
       "url": "https://www.psypost.org/mild-electrical-brain-stimulation-paired-with-brain-training-eases-anxiety-and-sleepiness-after-covid-19-small-trial-suggests/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "74fb7d55c5d6",
@@ -272,54 +320,6 @@
       "aiSummaryEn": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
       "keyPoints": [],
       "url": "https://www.psypost.org/trust-in-trump-emerges-as-one-of-the-strongest-predictors-of-belief-in-a-vaccine-autism-link/",
-      "featured": false
-    },
-    {
-      "id": "e8028355699b",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "3시간 전 / 3h ago",
-      "title": "Stanford scientists pinpoint two gut molecules tied to brain aging processes",
-      "titleKo": "",
-      "summary": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
-      "aiSummary": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/stanford-scientists-pinpoint-two-gut-molecules-tied-to-brain-aging-processes/",
-      "featured": false
-    },
-    {
-      "id": "cb01ed4c6d00",
-      "tag": "psych",
-      "tagLabel": "심리학 / Psychology",
-      "source": "PsyPost",
-      "time": "5시간 전 / 5h ago",
-      "title": "High self-esteem may offset jealousy in low-power men, but psychology research points to a catch for their partners",
-      "titleKo": "",
-      "summary": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
-      "aiSummary": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
-      "keyPoints": [],
-      "url": "https://www.psypost.org/high-self-esteem-may-offset-jealousy-in-low-power-men-but-psychology-research-points-to-a-catch-for-their-partners/",
-      "featured": false
-    },
-    {
-      "id": "e536ecb70630",
-      "tag": "ai",
-      "tagLabel": "AI 연구 / AI Research",
-      "source": "arXiv – cs.LG",
-      "time": "21시간 전 / 21h ago",
-      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
-      "titleKo": "",
-      "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$",
-      "aiSummary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$",
-      "keyPoints": [],
-      "url": "https://arxiv.org/abs/2612.39832",
       "featured": false
     }
   ]
