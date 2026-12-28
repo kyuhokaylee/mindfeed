@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-27T23:37:03.959165+00:00",
+  "updated": "2026-12-28T05:43:16.433369+00:00",
   "total": 20,
   "articles": [
+    {
+      "id": "ea679fbd57a1",
+      "tag": "neuro",
+      "tagLabel": "신경과학 / Neuroscience",
+      "source": "ScienceDaily Mind",
+      "time": "5일 전 / 5d ago",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "titleKo": "",
+      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "aiSummary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "aiSummaryKo": "",
+      "aiSummaryEn": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "keyPoints": [],
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "featured": true
+    },
     {
       "id": "fb9bd305f896",
       "tag": "psych",
@@ -16,7 +32,7 @@
       "aiSummaryEn": "In a trial across 26 U.S. colleges, students offered a coached digital therapy program after screening were far more likely to start care and had lower disorder rates up to two years later.",
       "keyPoints": [],
       "url": "https://www.psypost.org/coached-digital-therapy-boosts-college-mental-health-care-and-lowers-disorder-ra/",
-      "featured": true
+      "featured": false
     },
     {
       "id": "d694488da739",
@@ -304,22 +320,6 @@
       "aiSummaryEn": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
       "keyPoints": [],
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "featured": false
-    },
-    {
-      "id": "42b544c86ae4",
-      "tag": "neuro",
-      "tagLabel": "신경과학 / Neuroscience",
-      "source": "ScienceDaily Mind",
-      "time": "5일 전 / 5d ago",
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "titleKo": "",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "aiSummary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "aiSummaryKo": "",
-      "aiSummaryEn": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "keyPoints": [],
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
       "featured": false
     }
   ]
